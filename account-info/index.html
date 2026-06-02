@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>قرض الحسنه مطهری آذرخواران</title>
+
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../vazirmatn/vazirmatn.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>صندوق قرض الحسنه مطهری آذرخواران</h1>
+    <p>(استعلام اطلاعات حساب)</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="icon-box">
+    📩
+</div>
+
+<h2>استعلام اطلاعات حساب</h2>
+
+      <form>
+
+        <div class="row">
+          <input
+            type="text"
+            placeholder="کد ملی"
+            maxlength="10"
+            pattern="[0-9]{10}"
+            required
+            oninvalid="this.setCustomValidity('کد ملی باید دقیقاً ۱۰ رقم باشد')"
+            oninput="this.setCustomValidity('')">
+
+          <input
+            type="tel"
+            placeholder="شماره تلفن همراه"
+            maxlength="11"
+            pattern="09[0-9]{9}"
+            required
+            oninvalid="this.setCustomValidity('شماره تلفن همراه را به درستی وارد نمایید')"
+            oninput="this.setCustomValidity('')">
+        </div>
+
+        <hr class="divider">
+
+        <div class="section-title">
+          راهنمای استعلام
+        </div>
+
+        <p class="note">
+          جهت دریافت اطلاعات حساب، کد ملی و شماره تلفن همراه ثبت شده نزد صندوق را وارد نمایید.
+        </p>
+
+        <p class="note">
+          در صورت تطابق اطلاعات، شماره حساب و موجودی حساب از طریق پیامک به شماره همراه ثبت شده ارسال خواهد شد.
+        </p>
+
+        <label class="checkbox">
+          <input type="checkbox" required>
+          شماره تلفن همراه وارد شده متعلق به صاحب حساب بوده و صحت اطلاعات وارد شده را تأیید می‌کنم.
+        </label>
+
+        <button type="submit">
+          ارسال اطلاعات حساب
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <footer>
+    تمامی حقوق متعلق به این سایت برای قرض الحسنه مطهری آذرخواران محفوظ می باشد. © 2026
+  </footer>
+
+</body>
+
+</html>

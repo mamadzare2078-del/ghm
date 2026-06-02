@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>قرض الحسنه مطهری آذرخــواران</title>
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../vazirmatn/vazirmatn.css">
+  <link rel="stylesheet" href="style.css">
+  
+
+  <!-- Persian Datepicker -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/css/persian-datepicker.min.css">
+
+</head>
+
+<body>
+
+  <header>
+    <h1>صندوق قرض الحسنه مطهری آذرخواران</h1>
+    <p>(فرم افتتاح حساب)</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h2>افتتاح حساب</h2>
+
+      <form>
+
+        <input type="text" placeholder="نام" title="لطفا نام را به فارسی وارد کنید" required>
+
+        <input type="text" placeholder="نام خانوادگی" title="لطفا نام خانوادگی را به فارسی وارد کنید" required>
+
+        <input type="text" placeholder="نام پدر" title="لطفا نام پدر را به فارسی وارد کنید" required>
+
+        <input type="text" placeholder="کد ملی" pattern="[0-9] {10}" maxlength="10" minlength="10" title="کد ملی باید 10 رقمی باشد" required>
+
+        <input type="tel" placeholder="تلفن همراه" pattern="09 [0-9] {9}" maxlength="11" title="شماره موبایل باید با ٠۹ شروع شود" required>
+
+        <input type="text" class="birthdate" placeholder="تاریخ تولد" title="لطفا تاریخ تولد خود را وارد کنید" required>
+
+        <select required title="لطفا جنسیت خود را وارد کنید">
+          <option value="" selected disabled hidden  >جنسیت را انتخاب کنید </option>
+          <option>مرد</option>
+          <option>زن</option>
+        </select>
+
+        <textarea placeholder="نشانی محل سکونت" rows="4" required title="لطفا نشانی محل سکونت خود را وارد کنید"></textarea>
+
+        <button type="submit">ثبت درخواست</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <footer>
+    تمامی حقوق متعلق به این سایت برای قرض الحسنه مطهری آذرخواران محفوظ می باشد. © 2026
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/persian-date@1.1.0/dist/persian-date.min.js"></script>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/js/persian-datepicker.min.js"></script>
+
+  <script>
+    $(".birthdate").persianDatepicker({
+      format: 'YYYY/MM/DD',
+      initialValue: false
+    });
+  </script>
+
+</body>
+
+</html>

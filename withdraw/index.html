@@ -1,0 +1,101 @@
+<!-- withdraw.html -->
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>قرض الحسنه مطهری آذرخــواران</title>
+
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../vazirmatn/vazirmatn.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+
+  <header>
+    <h1>صندوق قرض الحسنه مطهری آذرخواران</h1>
+    <p>(فرم درخواست برداشت موجودی)</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h2>مشخصات صاحب حساب</h2>
+
+      <form>
+
+        <div class="row">
+          <input type="text" placeholder="نام" required>
+          <input type="text" placeholder="نام خانوادگی" required>
+        </div>
+
+        <div class="row">
+          <input type="text" placeholder="نام پدر" required>
+          <input type="text" placeholder="کد ملی" required>
+        </div>
+
+        <input type="tel" placeholder="شماره همراه" required>
+
+        <hr class="divider">
+
+        <div class="section-title">
+          اطلاعات برداشت
+        </div>
+
+        <input type="text" id="amount" placeholder="مبلغ درخواستی" required>
+
+        <input type="text" placeholder="شماره کارت" required>
+
+        <input type="text" placeholder="شماره شبا" required>
+
+        <input type="text" placeholder="نام بانک" required>
+
+        <p class="note">
+          شماره کارت و شماره شبا حتماً باید متعلق به صاحب حساب باشد.
+        </p>
+
+        <label class="checkbox">
+          <input type="checkbox" required>
+          صحت اطلاعات وارد شده را تأیید می‌کنم.
+        </label>
+
+        <button type="submit">
+          ثبت درخواست
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+  <script>
+
+const amountInput = document.getElementById("amount");
+
+amountInput.addEventListener("input", function (e) {
+
+  let value = e.target.value.replace(/,/g, '');
+
+  if (!isNaN(value) && value !== "") {
+
+    e.target.value = Number(value).toLocaleString('en-US');
+
+  }
+
+});
+
+</script>
+
+  <footer>
+    تمامی حقوق متعلق به این سایت برای قرض الحسنه مطهری آذرخواران محفوظ می باشد. © 2026
+  </footer>
+
+</body>
+
+</html>

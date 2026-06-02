@@ -1,0 +1,124 @@
+<!-- loan.html -->
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>قرض الحسنه مطهری آذرخــواران</title>
+
+<link rel="stylesheet" href="../reset.css">
+<link rel="stylesheet" href="../vazirmatn/vazirmatn.css">
+  <link rel="stylesheet" href="style.css">
+  
+
+  <!-- Persian Datepicker -->
+  
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/css/persian-datepicker.min.css">
+
+</head>
+
+<body>
+
+  <header>
+    <h1>صندوق قرض الحسنه مطهری آذرخواران</h1>
+    <p>(فرم درخواست تسهیلات)</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h2>مشخصات وام‌گیرنده</h2>
+
+      <form>
+
+        <div class="row">
+          <input type="text" placeholder="نام" required>
+          <input type="text" placeholder="نام خانوادگی" required>
+        </div>
+
+        <div class="row">
+          <input type="text" placeholder="نام پدر" required>
+          <input type="text" placeholder="کد ملی" required>
+        </div>
+
+        <div class="row">
+          <input type="text" placeholder="شماره شناسنامه" required>
+          <input type="tel" placeholder="تلفن همراه" required>
+        </div>
+
+        <div class="row">
+          <input type="text" class="birthdate" placeholder="تاریخ تولد" required>
+          <input type="text" placeholder="شغل" required>
+        </div>
+
+        <input type="text" placeholder="مبلغ درخواستی" required>
+
+        <textarea placeholder="نشانی محل سکونت" rows="4" required></textarea>
+
+        <!--  قسمت مشخصات ضامن  -->
+
+<div class="section-title">
+  مشخصات ضامن
+</div>
+
+<div class="row">
+  <input type="text" placeholder="نام " required>
+  <input type="text" placeholder="نام خانوادگی " required>
+</div>
+
+<div class="row">
+  <input type="text" placeholder="نام پدر " required>
+  <input type="text" placeholder="کد ملی " required>
+</div>
+
+<div class="row">
+  <input type="text" placeholder="تاریخ تولد " class="birthdate" required>
+  <input type="tel" placeholder="شماره همراه " required>
+</div>
+
+<div class="row">
+  <input type="text" placeholder="شغل " required>
+</div>
+
+<textarea placeholder="نشانی محل سکونت " rows="4" required></textarea>
+        <p class="note">
+          بازپرداخت تمامی تسهیلات در ۱۰ قسط انجام می‌شود.
+        </p>
+
+        <button type="submit">
+          ثبت درخواست
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <footer>
+    تمامی حقوق متعلق به این سایت برای قرض الحسنه مطهری آذرخواران محفوظ می باشد. © 2026
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/persian-date@1.1.0/dist/persian-date.min.js"></script>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/js/persian-datepicker.min.js"></script>
+
+  <script>
+    $(".birthdate").persianDatepicker({
+      format: 'YYYY/MM/DD',
+      initialValue: false
+    });
+  </script>
+
+</body>
+
+</html>
